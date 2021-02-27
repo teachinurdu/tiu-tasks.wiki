@@ -8,3 +8,10 @@ Below are recommended guidelines and best practices for creating TiU IMAGE graph
 4. Good graphics contain minimal text and thoughtfully use of icons and other graphic elements.  
 5. Export final images in png/jpg in white background as well as in transparent background.  
 6. Keep the final image in .svg format so that anyone can improvise it further using open tools without having to face pixelation issues.
+
+
+# FOSS Tools for graphic design
+1. https://inkscape.org  
+2. https://www.gimp.org  
+3. https://www.draw.io  
+4. https://gephi.org  
