@@ -12,6 +12,8 @@ Below are recommended guidelines and best practices for creating TiU IMAGE graph
 
 # FOSS Tools for graphic design
 1. https://inkscape.org  
+> Tutorials: [Introducing Inkscape](https://clixplatform.tiss.edu/i2c-new-eng/course/course_section/58c3b18ba6127d0161b38756/58c3b18ca6127d0161b38758/58c3b18da6127d0161b3875a/)
+
 2. https://www.gimp.org  
 3. https://www.draw.io  
 4. https://gephi.org  
