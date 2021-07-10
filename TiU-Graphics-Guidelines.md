@@ -17,3 +17,7 @@ Below are recommended guidelines and best practices for creating TiU IMAGE graph
 2. https://www.gimp.org  
 3. https://www.draw.io  
 4. https://gephi.org  
+
+# On Vector Graphics
+Vector graphics is the modern day approach of designing illustration graphics without worrying about size or pixelation. Vector graphics can be used to design anything from logos and icons to posters, board games, and complex illustrations. 
+> Tutorials: https://teachcomputing.org/curriculum/key-stage-3/media-vector-graphics
