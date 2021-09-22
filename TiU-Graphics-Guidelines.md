@@ -10,14 +10,6 @@ Below are recommended guidelines and best practices for creating TiU IMAGE graph
 6. Keep the final image in .svg format so that anyone can improvise it further using open tools without having to face pixelation issues.
 
 
-# FOSS Tools for graphic design
-1. https://inkscape.org  
-> Tutorials: [Introducing Inkscape](https://clixplatform.tiss.edu/i2c-new-eng/course/course_section/58c3b18ba6127d0161b38756/58c3b18ca6127d0161b38758/58c3b18da6127d0161b3875a/)
-
-2. https://www.gimp.org  
-3. https://www.draw.io  
-4. https://gephi.org  
-
 # On Vector Graphics
 Vector graphics is the modern day approach of designing illustration graphics without worrying about size or pixelation. Vector graphics can be used to design anything from logos and icons to posters, board games, and complex illustrations. 
 > Tutorials: https://teachcomputing.org/curriculum/key-stage-3/media-vector-graphics
